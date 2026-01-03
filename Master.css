@@ -1,0 +1,52 @@
+#funfactsofphoneix {
+    width: 30%;
+    padding-left: 15px;
+    margin: auto;
+    float: right;
+    font-style: italic;
+    background-color: lightgrey;
+}
+#funfactsoftucson {
+    width: 30%;
+    padding-left: 15px;
+    margin: auto;
+    float: right;
+    font-style: italic;
+    background-color: lightgrey;
+}
+#funfactsofflagstaff {
+    width: 30%;
+    padding-left: 15px;
+    margin: auto;
+    float: right;
+    font-style: italic;
+    background-color: lightgrey;
+}
+* {
+    font-family: Arial, sans-serif;
+}
+nav a:hover {
+    color: rgb(255, 0, 0) !important;
+}
+#flagpicture {
+    float: right;
+}
+section.relative {
+    position: relative;
+    left: 20px;
+    top: 10px;
+}
+div.absolute {
+    position: absolute;
+    left: 1000px;
+    top: 0px;
+}
+tr {
+    background-color: lightgrey;
+}
+td.city {
+    font-weight: bold;
+}
+td.info {
+    font-style: italic;
+}

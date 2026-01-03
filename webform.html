@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="Master.css">
+        <div id="flagpicture">
+            <img src="Flag_of_Arizona.jpg" alt="Arizona state Flag" style="width: 200px; height: 150px;" ><br>
+            <cite>Image Source: Wikipedia</cite>
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+            var email = document.getElementById('email');
+            var confirmEmail = document.getElementById('Confirm Email');
+            function validateEmail() {
+                if (email.value !== confirmEmail.value) {
+                    confirmEmail.setCustomValidity("Emails do not match");
+                    confirmEmail.style.borderColor = "red";
+                    alert("Emails do not match");
+                } else {
+                    confirmEmail.setCustomValidity("Emails match");
+                    confirmEmail.style.borderColor = "green";
+                    alert("Emails match");
+                }
+            }
+            confirmEmail.addEventListener('change', validateEmail);
+        });
+        </script>   
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="homepage.html" target="_blank">Home</a>
+        <a href="Flagstaff.html" target="_blank">Flagstaff</a>
+        <a href="Phoenix.html" target="_blank">Phoenix</a>
+        <a href="Tucson.html" target="_blank">Tucson</a>
+    </nav>
+    <main>
+        <header>
+            <h2>Contact Form</h2>
+            <h3>We would love to hear from you!</h3>
+        </header>
+        <section class="relative">
+            <form action="/webform.html" method="post">
+                <label for="Firstname">Firstname:</label><br>
+                <input type="text" id="Firstname" name="Firstname" placeholder="Enter your First Name" required><br><br>
+
+                <label for="Lastname">Last Name:</label><br>
+                <input type="text" id="Lastname" name="Lastname" placeholder="Enter your Last Name" required><br><br>
+                
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Email" required><br><br>
+
+                <label for="Confirm Email">Confirm Email:</label><br>
+                <input type="email" id="Confirm Email" name="Confirm Email" placeholder="Comfirm Email" required><br><br>
+                
+                <label for="question">Ask a Question:</label><br>
+                <textarea id="question" name="question" rows="4" cols="50" placeholder="Type your question here" required></textarea><br><br>
+                </label>
+                
+                <input type="submit" value="Submit">
+            </form>
+        <div class="absolute">
+            <h3>Follow Us on Social Media</h3>
+                <p>
+                    <ol>
+                        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+                        <li><a href="https://www.twitter.com/" target="_blank">Twitter</a></li>
+                        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+                    </ol>
+                </p>
+        </div>
+        </section>
+    </main>
+</html>
